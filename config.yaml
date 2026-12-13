@@ -1,0 +1,14 @@
+server:
+  host: 127.0.0.1
+  port: 8000
+security:
+  admin_password: change-this-password
+vision:
+  threshold: 0.45
+  detector: SCRFD_500M_KPS
+  recognizer: MobileFace
+  camera_index: 0
+  interval: 3
+  width: 640
+  height: 480
+data_dir: data

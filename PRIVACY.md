@@ -1,0 +1,11 @@
+# Privacy rules
+- Enroll only people who agreed (recorded at registration and import), and ask the college before any hallway test.
+- Put a visible "camera on" notice where people pass.
+- Never save raw video, or unknown faces or embeddings.
+- Never commit `data/` to git.
+- Do not log embeddings.
+- Deleting a student removes photos, embeddings and records.
+- Provide a "delete everything" action.
+- Keep the server on localhost, behind an admin login.
+- Delete the uploaded ZIP and temporary files after an import.
+- Check model weight licences before any real or commercial use.

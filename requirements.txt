@@ -1,0 +1,8 @@
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+Pillow==13.0.0
+PyYAML==6.0.4
+itsdangerous==2.2.0
+uniface[cpu]==4.4.1
+faiss-cpu==1.16.1
